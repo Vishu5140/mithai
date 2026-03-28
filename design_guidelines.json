@@ -1,0 +1,108 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_and_earthy",
+  "brand_identity": {
+    "name": "Shakti Sweets",
+    "vibe": "Trust, tradition, 20+ years legacy, authentic taste, premium local shop",
+    "target_audience": "Local residents of Shamli, families, festival buyers, authentic sweets seekers"
+  },
+  "colors": {
+    "background": "#FDFBF7",
+    "surface": "#F5EFE6",
+    "primary": "#C89B3C",
+    "primary_hover": "#B38730",
+    "secondary": "#6A040F",
+    "secondary_hover": "#56030C",
+    "text_primary": "#2C1A12",
+    "text_secondary": "#5C4A42",
+    "border": "#E8DCC8"
+  },
+  "typography": {
+    "heading_font": "Playfair Display",
+    "body_font": "Outfit",
+    "accent_font": "Outfit",
+    "font_strategy": "Classic Serif for headings to convey legacy and tradition, paired with a clean geometric Sans for modern readability.",
+    "sizes": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-tight",
+      "h2": "text-4xl sm:text-5xl tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl leading-snug",
+      "h4": "text-xl sm:text-2xl",
+      "body": "text-base leading-relaxed",
+      "label": "text-xs tracking-[0.2em] uppercase font-bold"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_gap": "py-24 md:py-32",
+    "grid_strategy": "Bento Grid (Mode A: The Tetris Grid) for Categories. Asymmetrical layouts with generous negative space.",
+    "border_radius": "rounded-2xl md:rounded-3xl"
+  },
+  "components": {
+    "navigation": {
+      "style": "Glassmorphism sticky header (backdrop-blur-xl bg-[#FDFBF7]/80). Links must be visible on desktop. CTA button for WhatsApp.",
+      "links": ["Home", "About Us", "Our Sweets", "Festive Offers", "Contact"]
+    },
+    "hero": {
+      "style": "Split layout or asymmetrical grid. Massive Playfair Display heading, warm emotional subheading. Two CTAs: 'Get Directions' (Primary Saffron) and 'WhatsApp Us' (Outline or Green).",
+      "image_treatment": "No heavy black overlays unless text is on top. Keep the hero image vibrant."
+    },
+    "about_section": {
+      "style": "Overlapping images (shop interior + sweets). Text aligned to one side with '20+ Years Legacy' as an overline label. Generous negative space."
+    },
+    "categories_grid": {
+      "style": "Bento layout. 4-5 items. Tall items (col-span-4 row-span-2) and wide items. Hover effects on images (scale 105%). Glassmorphism labels floating on the bottom of the image cards."
+    },
+    "festive_offers": {
+      "style": "Deep maroon background (#6A040F) section to break the flow. Saffron text accents, gold borders. Premium feel for gifting."
+    },
+    "contact_and_footer": {
+      "style": "Clean form + Google Maps embed side-by-side. Big text footer. Sticky WhatsApp button fixed at bottom right."
+    }
+  },
+  "animations": {
+    "libraries": ["gsap", "framer-motion"],
+    "strategy": "Light scroll animations (fade-up, subtle parallax). GSAP for hero reveal and scroll triggers. No heavy Locomotive scroll to preserve SEO/mobile perf.",
+    "hover_states": "Hover states must lift elements slightly (-translate-y-1) and increase shadow. CTAs should change bg color."
+  },
+  "media": {
+    "hero_sweets_thali": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/5c0df1ec-2082-4c18-a992-fbbee428baf0/images/b78b0eced41c6bdbab86f1709a37dd2990af620a612a81e13cc008a140ae1196.png",
+      "description": "High quality professional food photography of traditional Indian sweets on a brass thali.",
+      "usage": "Main Hero Section image"
+    },
+    "premium_sweets_box": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/5c0df1ec-2082-4c18-a992-fbbee428baf0/images/f9b208839a57b78efcb459f8c402aaa135319bd3ce0dadfe2b8fa4bd4107edc6.png",
+      "description": "Premium assorted Indian sweets box with golden mandala patterns.",
+      "usage": "Festive Offers / Today's Special section"
+    },
+    "shop_interior_legacy": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/5c0df1ec-2082-4c18-a992-fbbee428baf0/images/22fe016cc98658300df39cc31ac9c94f817dd9080326d47e7e7fdcb4a98ef583.png",
+      "description": "Warm, inviting interior of a traditional Indian sweet shop.",
+      "usage": "About Us / Legacy section"
+    },
+    "festive_celebration": {
+      "url": "https://images.pexels.com/photos/5878321/pexels-photo-5878321.jpeg",
+      "description": "Warm display of Indian sweets and diyas celebrating a festive occasion.",
+      "usage": "Banner or decorative image for festivals"
+    },
+    "kaju_katli_category": {
+      "url": "https://images.pexels.com/photos/10514163/pexels-photo-10514163.jpeg",
+      "description": "Plate of Kaju Katli sweets.",
+      "usage": "Categories Grid - Kaju Sweets"
+    },
+    "sweets_market_display": {
+      "url": "https://images.pexels.com/photos/36236282/pexels-photo-36236282.jpeg",
+      "description": "Colorful display of traditional Indian sweets.",
+      "usage": "Categories Grid or Gallery"
+    },
+    "fried_sweets_bowl": {
+      "url": "https://images.unsplash.com/photo-1727018427695-35a6048c91e7",
+      "description": "Metal bowl filled with fried food on top of a stove.",
+      "usage": "Categories Grid - Fried Sweets"
+    }
+  },
+  "icons_library": "lucide-react",
+  "testing": {
+    "requirements": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  }
+}
